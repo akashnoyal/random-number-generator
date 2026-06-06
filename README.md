@@ -1,16 +1,93 @@
-# React + Vite
+# Random Number Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that generates a random number between 1 and 100 using the `useState` Hook. This project demonstrates state management, event handling, and conditional rendering in React.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Generate a random number between 1 and 100
+* Display the generated number dynamically
+* Show a placeholder message before generating a number
+* Clean and responsive UI using Tailwind CSS
+* Instant UI updates using React state
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React
+* Vite
+* Tailwind CSS
+* JavaScript (ES6)
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Clone the repository
+
+```bash
+git clone https://github.com/akashnoyal/random-number-generator.git
+```
+
+### Navigate to the project folder
+
+```bash
+cd random-number-generator
+```
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Run the application
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```text
+random-number-generator/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+├── public/
+├── package.json
+└── README.md
+```
+
+## Functionality
+
+### Generate Random Number
+
+* Click the **Generate Number** button.
+* A random number between **1 and 100** is generated.
+* The generated number is displayed instantly on the screen.
+
+### Conditional Rendering
+
+Before clicking the button, the application displays:
+
+```text
+No number generated yet
+```
+
+After generating a number, the placeholder message is replaced with the generated random number.
+
+## Example
+
+```text
+Random Number: 57
+```
+
+## Learning Concepts
+
+* React Functional Components
+* useState Hook
+* Event Handling
+* Conditional Rendering
+* Dynamic UI Updates
+
+## Author
+
+Akash Noyal
